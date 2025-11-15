@@ -1,0 +1,227 @@
+/* =============================
+   FAMILY RESTAURANT - STYLES.CSS
+   ============================= */
+
+/* --- RESET (supprime les marges par défaut) --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- BODY --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* --- HEADER --- */
+header {
+  background-color: #114779; /* Rouge bordeaux */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+/* --- NAVIGATION --- */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 10px 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+/* --- HERO SECTION (bannière d’accueil) --- */
+.hero {
+  background-image: url("../images/restaurant.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 15px 25px;
+  border-radius: 10px;
+}
+
+/* --- MAIN CONTENT --- */
+main {
+  padding: 40px 20px;
+  text-align: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+main h2 {
+  color: blue;
+  margin-bottom: 15px;
+}
+
+/* --- MENU PAGE --- */
+.menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.dish {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  max-width: 250px; /* Taille de la carte */
+}
+
+.dish:hover {
+  transform: scale(1.03);
+}
+
+.menu-list img {
+  width: 100%;
+  max-width: 220px; /* Largeur maximale */
+  height: 150px; /* Hauteur fixée */
+  border-radius: 10px;
+  object-fit: cover; /* Ajuste sans déformer */
+  margin-bottom: 10px;
+}
+
+/* --- ABOUT PAGE --- */
+.about {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* --- GALLERY PAGE --- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* --- CONTACT PAGE --- */
+.contact-form {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background-color: #114779;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #114779;
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color:  #114779;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}/* === About Page Styling === */
+.about {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  line-height: 1.7;
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 30px 0;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.team-member img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.team-member div {
+  flex: 1;
+}
+
+.team-member h4 {
+  font-size: 1.4em;
+  color: blue;
+  margin-bottom: 10px;
+}
+
